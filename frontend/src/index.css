@@ -80,6 +80,34 @@ code {
     }
 }
 
+@layer utilities {
+    .glass-card {
+        background: rgba(255, 255, 255, 0.03);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    
+    .glass-card-hover {
+        background: rgba(255, 255, 255, 0.06);
+    }
+    
+    .glow-orange {
+        box-shadow: 0 0 20px rgba(255, 140, 66, 0.3);
+    }
+    
+    .glow-orange-strong {
+        box-shadow: 0 0 30px rgba(255, 140, 66, 0.7);
+    }
+    
+    .text-gradient {
+        background: linear-gradient(135deg, #FF8C42 0%, #FF3B30 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+}
+
 @layer base {
     [data-debug-wrapper="true"] {
         display: contents !important;
